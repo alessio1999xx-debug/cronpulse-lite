@@ -184,7 +184,8 @@ def cmd_history(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="cronpulse-lite",
                                 description="Wrap a cron job, log how it ran, alert a webhook when it fails or hangs.",
-                                epilog="Full version: https://py-forge.com/products/cronpulse-cli?utm_source=github&utm_medium=cli&utm_campaign=cronpulse-lite")
+                                epilog="Full version: https://py-forge.com/products/cronpulse-cli?utm_source=github&utm_medium=cli&utm_campaign=cronpulse-lite",
+                                formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     p.add_argument("--log", default=DEFAULT_LOG, help=f"JSONL run log (default {DEFAULT_LOG})")
     sub = p.add_subparsers(dest="command", required=True)
