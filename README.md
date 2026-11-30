@@ -4,7 +4,7 @@
 
 A single-file, zero-dependency Python wrapper that helps with cron job monitoring: it runs your command, records the exit code, duration and the last lines of output, kills it if it hangs, and posts an alert to Slack, Discord or any webhook when it fails.
 
-- One file, Python 3.9+ standard library only. Nothing to `pip install`.
+- Optional `pip install`, or just download the one file. Python 3.9+ standard library only.
 - Your job's exit code is passed through, so existing cron/CI logic keeps working.
 - Runs are kept in a local JSONL log you can `grep` or `jq`.
 
@@ -13,10 +13,19 @@ Need missed-job detection, a small dashboard, or Telegram alerts? That is the fu
 ## Install
 
 ```bash
+pip install cronpulse-lite
+cronpulse-lite --help
+```
+
+Or download the single file (Python 3.9+, stdlib only, no extra packages):
+
+```bash
 curl -fsSLO https://raw.githubusercontent.com/alessio1999xx-debug/cronpulse-lite/main/cronpulse_lite.py
 chmod +x cronpulse_lite.py
 ./cronpulse_lite.py --help
 ```
+
+After `pip install`, use `cronpulse-lite` in place of `./cronpulse_lite.py`.
 
 ## Get a Slack or Discord alert when a cron job fails
 
