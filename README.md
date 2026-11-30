@@ -86,6 +86,10 @@ cronpulse-lite catches jobs that **fail or hang**. It cannot notice a job that *
 | Missed check-in (the job never started) | No | Yes (`add` registers the expected interval; a missing check-in triggers an alert) |
 | Heartbeat endpoint and HTML dashboard | No | Yes (`ping` / `serve`) |
 
+![CronPulse CLI (paid version) demo](docs/cronpulse-cli-demo.gif)
+
+*CronPulse CLI (paid version) demo*
+
 One-time payment, yours to keep. No subscription. [Get CronPulse CLI →](https://py-forge.com/products/cronpulse-cli?utm_source=github&utm_medium=readme&utm_campaign=cronpulse-lite). Or get every PyForge tool, current and future, with the [All-Access Pass](https://py-forge.com/pass?utm_source=github&utm_medium=readme&utm_campaign=cronpulse-lite) ($99, one payment).
 
 More small self-hosted Python tools: [py-forge.com](https://py-forge.com/?utm_source=github&utm_medium=readme&utm_campaign=cronpulse-lite)
