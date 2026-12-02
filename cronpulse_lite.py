@@ -8,7 +8,7 @@ Single file, Python 3.9+ standard library only.
     cronpulse_lite.py history backup
 
 Full version (heartbeat server, dashboard, missed-run detection, Slack/Discord/Telegram,
-memory limits, recovery alerts, reports): https://py-forge.com/products/cronpulse-cli?utm_source=github&utm_medium=code&utm_campaign=cronpulse-lite
+memory limits, recovery alerts, reports): https://py-forge.com/products/cronpulse-cli?utm_source=github&utm_medium=cli&utm_campaign=cronpulse-lite
 """
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ import urllib.request
 from collections import deque
 from typing import List, Optional
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 DEFAULT_LOG = os.environ.get("CRONPULSE_LITE_LOG", os.path.join(os.path.expanduser("~"), ".cronpulse-lite.jsonl"))
 TAIL_LINES = 20

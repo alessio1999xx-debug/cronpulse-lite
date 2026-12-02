@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cronpulse-lite"
-version = "0.1.0"
+version = "0.1.1"
 description = "Cron job monitoring in one Python file: alerts to Slack, Discord or a webhook on failure or hang."
 readme = "README.md"
 license = "MIT"
